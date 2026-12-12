@@ -1,5 +1,7 @@
 # Ezkielyna API examples
 
+[![Powered by Ezkielyna API](https://ezkielyna.store/badge/powered-by-ezkielyna.svg)](https://ezkielyna.store/)
+
 Copy-paste examples for **[Ezkielyna API](https://api.ezkielyna.store)**: one API key for 100+ AI models (DeepSeek, GLM, Kimi, Qwen, MiniMax, Claude, GPT, Gemini, image and video models) through endpoints compatible with OpenAI and Anthropic. Top up with QRIS (any Indonesian bank or e-wallet), USDT or Binance Pay, starting at $0.5.
 
 > 🇮🇩 Bahasa Indonesia: lihat [bagian di bawah](#bahasa-indonesia).
