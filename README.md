@@ -14,6 +14,12 @@ Copy-paste examples for **[Ezkielyna API](https://api.ezkielyna.store)**: one AP
 | Status | [api.ezkielyna.store/status](https://api.ezkielyna.store/status) |
 | Setup guides (Cursor, Cline, OpenCode, n8n, …) | [ezkielyna.store/panduan](https://ezkielyna.store/panduan) |
 
+## Coding agent costs and Aider
+
+[Compare Kimi, GLM and DeepSeek in USD](coding-cost/README.md) with a Python calculator that works offline. Includes an Aider setup for Claude.
+
+[English](coding-cost/README.md) · [Indonesia](coding-cost/id.md) · [Melayu](coding-cost/ms.md) · [中文](coding-cost/zh.md) · [日本語](coding-cost/ja.md) · [Español](coding-cost/es.md)
+
 ## 1. Get a key
 1. Buy API Credit at [ezkielyna.store/api-credit](https://ezkielyna.store/api-credit). You get a redeem code on the order page.
 2. Sign in at [api.ezkielyna.store](https://api.ezkielyna.store), redeem the code under **Wallet**, then create a key under **API Keys**.

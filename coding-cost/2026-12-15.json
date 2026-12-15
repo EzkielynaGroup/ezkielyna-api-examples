@@ -1,0 +1,39 @@
+{
+  "source": "https://ezkielyna.com/data/model-catalog-v1.json",
+  "observed": "2026-12-15",
+  "models": [
+    {
+      "id": "kimi-k3.1-pro",
+      "prices": {
+        "premium": {
+          "unit": "usd_balance_per_million_tokens",
+          "input": 1.61365173,
+          "cached_input": 0.161365173,
+          "output": 8.440639446080368
+        }
+      }
+    },
+    {
+      "id": "glm-5.4",
+      "prices": {
+        "default": {
+          "unit": "usd_balance_per_million_tokens",
+          "input": 0.504,
+          "cached_input": 0.0935928,
+          "output": 1.5840216
+        }
+      }
+    },
+    {
+      "id": "deepseek-v4.1-flash-1214",
+      "prices": {
+        "default": {
+          "unit": "usd_balance_per_million_tokens",
+          "input": 0.15,
+          "cached_input": 0.003,
+          "output": 0.6
+        }
+      }
+    }
+  ]
+}
